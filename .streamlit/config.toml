@@ -1,0 +1,31 @@
+[server]
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+font = "Inter, sans-serif"
+headingFont = "Poppins, sans-serif"
+baseRadius = "large"
+buttonRadius = "full"
+
+[theme.dark]
+primaryColor = "#A78BFA"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151B33"
+textColor = "#E5E7EB"
+
+[theme.dark.sidebar]
+backgroundColor = "#111735"
+
+[theme.light]
+primaryColor = "#7C3AED"
+backgroundColor = "#FAFAFF"
+secondaryBackgroundColor = "#F1EEFF"
+textColor = "#1F2937"
+
+[theme.light.sidebar]
+backgroundColor = "#F3F0FF"

@@ -1,0 +1,10 @@
+[
+ {
+  "rank": 1,
+  "paper_id": 10,
+  "title": "Naive Bayes and support vector machines for SMS spam detection",
+  "dataset": "SMS Spam Collection",
+  "ok": true,
+  "reason": "public source (csv), checked catalogue entry"
+ }
+]

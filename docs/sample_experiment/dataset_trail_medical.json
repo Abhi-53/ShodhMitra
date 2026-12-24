@@ -1,0 +1,10 @@
+[
+ {
+  "rank": 1,
+  "paper_id": 1,
+  "title": "Support vector machines for breast cancer diagnosis",
+  "dataset": "Wisconsin Diagnostic Breast Cancer",
+  "ok": true,
+  "reason": "public source (sklearn), checked catalogue entry"
+ }
+]
